@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fucking hell, James and Liv</title>
-<meta name="claude:search" content="A joke engagement microsite for a newly engaged couple, set up as a wedding prep checklist. Ticking off each silly planning job awards spouse points to one partner, with a live scoreboard and a congratulations card at the end. Cobalt blue and sunshine yellow, like a scoreboard or a game show.">
+<meta name="claude:search" content="A joke engagement microsite for a newly engaged couple, set up as an engagement survival checklist. Ticking off each silly milestone awards spouse points to one partner, with a live scoreboard and a congratulations card at the end. Cobalt blue and sunshine yellow, like a scoreboard or a game show.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;600;800&display=swap" rel="stylesheet">
@@ -35,7 +35,7 @@ button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
   <div class="ring" aria-hidden="true"></div>
   <div class="wrap">
     <h1>Fucking hell, <em>James and Liv.</em></h1>
-    <p>You're engaged. Actually engaged. We checked twice. Welcome to wedding prep, where every job earns spouse points and nobody is keeping score (everyone is keeping score).</p>
+    <p>You're engaged. Actually engaged. We checked twice. Every engagement milestone now earns spouse points and nobody is keeping score (everyone is keeping score).</p>
   </div>
 </header>
 
@@ -75,8 +75,8 @@ button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
 .task.done .pts{display:none}
 </style>
   <section class="sec">
-    <h2>The wedding prep list</h2>
-    <p class="sub">Tap whoever actually did it. Points are final. Appeals cost one round of drinks.</p>
+    <h2>The engagement survival list</h2>
+    <p class="sub">Tap whoever pulled it off. Points are final. Appeals cost one round of drinks.</p>
     <div class="list" id="list"></div>
   </section>
 
@@ -91,12 +91,12 @@ button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
 .reset{display:block;margin:18px auto 0;background:none;color:var(--soft);text-decoration:underline}
 footer{text-align:center;color:var(--soft);font-size:14px;padding:26px 18px 40px}
 </style>
-  <div class="prog"><div class="row"><span>Wedding readiness</span><span id="pct">0%</span></div><div class="bar"><i id="bar"></i></div></div>
+  <div class="prog"><div class="row"><span>Engagement level</span><span id="pct">0%</span></div><div class="bar"><i id="bar"></i></div></div>
 
   <section class="congrats">
     <span>Official verdict</span>
     <h2>Congratulations, you absolute legends.</h2>
-    <p>Genuinely chuffed for you both. Whoever wins on points, the real winner is everyone who gets a free bar. Now put a drink on this coaster and start the guest list.</p>
+    <p>Genuinely chuffed for you both. Whoever wins on points, the real winner is everyone who gets a free bar. Now put a drink on this coaster and let someone else worry about the barn.</p>
   </section>
   <button class="reset" id="reset">Reset the scores (sore loser button)</button>
 </main>
@@ -105,20 +105,18 @@ footer{text-align:center;color:var(--soft);font-size:14px;padding:26px 18px 40px
 <script>
 {
 const T=[
- ["Post the ring pic","Write a caption. Delete it. Settle on 'Yes 💍'. Collect 400 likes from people you last spoke to in Year 9.",20],
- ["Suit fitting","Now he's no longer a fat stormtrooper, the tailor can finally stop asking if sir will be wearing the armour underneath.",30],
- ["Set a budget","Pick a sensible number. Say it out loud to a venue. Watch them laugh. Remortgage.",25],
- ["Guest list","Aim for 80. Land on 140. Nobody knows who Craig is. Craig is coming.",40],
- ["Do not invite the ex","Not as a 'mature gesture'. Not 'just to the evening do'. No.",35],
- ["Cake tasting","The only bit of wedding planning anyone enjoys. Book four tastings. Cancel a venue viewing to fit in a fifth.",20],
- ["Venue hunting","Tour 14 identical barns. Each one costs £9k more because of the 'exposed beams'.",30],
- ["Choose the colour scheme","Spend 40 minutes on sage vs eucalyptus vs dusty olive. They are all green. It is all green.",15],
- ["Pick a first dance","Choose a song that means something to you both. Not Mr Brightside. It's about being cheated on.",25],
- ["Stag and hen","Agree on a chilled weekend away. Watch it become four days in Marbella. Find out the details on Monday.",35],
- ["Seating plan","Keep the two uncles who fell out in 2011 apart. Nobody remembers why. Nobody is allowed to ask.",40],
- ["Chair covers","Nod thoughtfully. Say 'ooh, the ivory'. This is what marriage is now.",15],
- ["Write the vows","Under four minutes. No inside jokes that need a PowerPoint. The bar opens straight after.",45],
- ["Name change admin","Passport, bank, DVLA, Tesco Clubcard. Discover marriage is 10% love and 90% forms.",30]
+ ["Say 'my fiancée' unnecessarily","At least 30 times a day. In Greggs. To the DPD man. To the cat.",20],
+ ["Show the ring to a stranger","Bonus points if they didn't ask. Double if they're clearly in a rush.",25],
+ ["Formally retire the fat stormtrooper","He's not that man any more. Hand back the armour. A moment's silence, please.",30],
+ ["Delete Hinge","Both of you. Right now. We'll wait.",40],
+ ["Survive 'so when's the wedding?'","Asked within 11 minutes of announcing it. By an aunt.",20],
+ ["Survive 'so when are the babies?'","Asked 11 minutes after that. Same aunt.",30],
+ ["Win your first engaged argument","Topic: whose turn it is to empty the dishwasher. Stakes: now basically legally binding.",35],
+ ["Agree on one shared Netflix profile","The hardest negotiation of the entire engagement. Bring a mediator.",40],
+ ["Learn the in-laws' WiFi password","You're family now. Stop asking every time.",15],
+ ["Hear the group chat's new name","The mates have renamed it already. It is unrepeatable. Accept it.",20],
+ ["Pretend you always wanted a barn","Nobody grows up dreaming of a barn. Everybody ends up in a barn.",25],
+ ["Buy a drink for whoever made this","You know who you are. Put a drink on the coaster. Make it a nice one.",45]
 ];
 const K='jl-scores-v1';
 let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
